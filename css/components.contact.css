@@ -1,0 +1,163 @@
+/* ******************************************** */
+/** COMPONENT: CONTACT
+/* ******************************************** */
+
+/* CONTACT */
+.c-contact {
+    position: relative;
+}
+
+.c-contact__pic {
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.c-contact__title {
+    text-align: center;
+    font-size: 2rem;
+    display: block;
+    font-weight: 600;
+    margin: 2rem 0;
+    color: var(--color-lighter);
+}
+
+.c-contact__deco {
+    width: 100%;
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    fill: var(--color-primary);
+}
+
+.c-contact__svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+
+/* ! ANIMACIONES */
+
+.c-contact__transition{
+    transform: translate3d(0,6rem,0);
+    opacity: 0;
+}
+.is-visible .c-contact__transition{
+    transform: translate3d(0,0,0);
+    opacity: 1;
+    transition:
+        opacity 850ms ease-out,
+        transform 1s var(--easeOutCubic);
+}
+
+.is-visible .c-contact__form{ transition-delay: 250ms }
+
+
+
+
+
+/* ********************** SHORT MOBILE ********************** */
+
+@media (max-width: 22.5rem){ /* 360px */
+}
+
+
+
+
+
+/* ********************** TALL MOBILE PORTRAIT ********************** */
+
+@media (max-width: 47.9375rem) and (min-height: 45.625rem){ /* 767px, 730px */
+}
+
+ 
+
+
+
+/* ********************** MOBILE LANDSCAPE ********************** */
+
+@media (orientation: landscape) and (min-width: 31.25rem) and (max-width: 47.9375rem) { /* 500px, 767px */
+}
+
+
+
+
+
+/* ********************** de Mobile a TABLET ********************** */
+
+@media (min-width: 48rem) { /* 768px */
+    .c-contact__container {
+        width: 66%;
+        margin: 0 auto;
+    }
+    
+    .c-contact__title {
+        font-size: 2.8rem;
+    }
+    
+}
+@media (min-width: 48rem) and (orientation: portrait) {
+}
+
+
+
+
+/* ********************** de Tablet a DESKTOP ********************** */
+
+@media (min-width: 61.25rem) { /* 980px */
+    .c-contact__container {
+        width: 60%;
+    }
+
+    .c-contact__title {
+        font-size: 2.6rem;
+        letter-spacing: 0.1rem;
+        line-height: 3.2rem;
+    }
+}
+
+
+
+
+/* ********************** de Desktop a DESKTOP 2 ********************** */
+
+@media (min-width: 75rem) { /* 1200px */
+}
+@media (min-width: 75rem) and (min-height: 45rem){
+}
+
+
+
+
+/* ********************** de Desktop 2 a HD ********************** */
+
+@media (min-width: 87.5rem) { /* 1400px */
+    .c-contact__container {
+        width: 45%;
+    }
+}
+@media (min-width: 87.5rem) and (min-height: 49.375rem) { /* 1400px, 790px */
+}
+
+
+
+
+/* ********************** de Hd a FULL HD ********************** */
+
+@media (min-width: 160rem) {
+}
+@media (min-width: 160rem) and (min-height: 49.375rem){ /* 1400px, 790px */
+}
+@media (min-width: 160rem) and (min-height: 56.25rem){ /* 1400px, 900px */
+}
+
+@media (min-width: 112.5rem) { /* 1800px */
+}
+@media (min-width: 112.5rem) and (min-height: 56.25rem) { /* 1800px, 900px */
+}

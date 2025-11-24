@@ -1,0 +1,17 @@
+/* ******************************************** */
+/** UTILITIES: GENERAL
+/* ******************************************** */
+
+/* TAP SIZE */
+
+.u-tap-size{
+    position: relative;
+}
+
+
+/* SEO */
+
+.u-hidden-for-seo{
+    position: absolute;
+    left: -9999px;
+}

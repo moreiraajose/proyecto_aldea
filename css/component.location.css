@@ -1,0 +1,103 @@
+/* ******************************************** */
+/** COMPONENT: LOCACION
+/* ******************************************** */
+
+/* LOCACION */
+
+.c-location {
+    display: block;
+    height: 50vh;
+    min-height: 30rem;
+    width: 100%;
+    background-color: var(--color-lighter);
+}
+.c-location__map{
+    width: 100%;
+    height: 100%;
+}
+.c-location [src*="marker.svg"]{
+    display: block;
+    width: 4rem;
+    height: 5.2rem;
+}
+
+
+
+/* ********************** SHORT MOBILE ********************** */
+
+@media (max-width: 22.5rem){ /* 360px */
+}
+
+
+
+
+
+/* ********************** TALL MOBILE PORTRAIT ********************** */
+
+@media (max-width: 47.9375rem) and (min-height: 45.625rem){ /* 767px, 730px */
+}
+
+ 
+
+
+
+/* ********************** MOBILE LANDSCAPE ********************** */
+
+@media (orientation: landscape) and (min-width: 31.25rem) and (max-width: 47.9375rem) { /* 500px, 767px */
+}
+
+
+
+
+
+/* ********************** de Mobile a TABLET ********************** */
+
+@media (min-width: 48rem) { /* 768px */
+}
+@media (min-width: 48rem) and (orientation: portrait) {
+}
+
+
+
+
+/* ********************** de Tablet a DESKTOP ********************** */
+
+@media (min-width: 61.25rem) { /* 980px */
+}
+
+
+
+
+/* ********************** de Desktop a DESKTOP 2 ********************** */
+
+@media (min-width: 75rem) { /* 1200px */
+}
+@media (min-width: 75rem) and (min-height: 45rem){
+}
+
+
+
+
+/* ********************** de Desktop 2 a HD ********************** */
+
+@media (min-width: 87.5rem) { /* 1400px */
+}
+@media (min-width: 87.5rem) and (min-height: 49.375rem) { /* 1400px, 790px */
+}
+
+
+
+
+/* ********************** de Hd a FULL HD ********************** */
+
+@media (min-width: 160rem) {
+}
+@media (min-width: 160rem) and (min-height: 49.375rem){ /* 1400px, 790px */
+}
+@media (min-width: 160rem) and (min-height: 56.25rem){ /* 1400px, 900px */
+}
+
+@media (min-width: 112.5rem) { /* 1800px */
+}
+@media (min-width: 112.5rem) and (min-height: 56.25rem) { /* 1800px, 900px */
+}

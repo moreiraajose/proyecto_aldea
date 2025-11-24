@@ -1,0 +1,85 @@
+/* ******************************************** */
+/** COMPONENT: BTN
+/* ******************************************** */
+
+/* BTN */
+.c-btn {
+    display: inline-block;
+    background-color: var(--color-primary);
+    color: var(--color-lightest);
+    font-size: 1.4rem;
+    font-weight: 700;
+    padding: 1em 2.4em;
+    letter-spacing: 0.1em;
+    text-transform: capitalize;
+    text-align: center;
+}
+@media (min-width: 48rem) { /* 768px */
+    .c-btn {
+        font-size: 1.5rem;
+    }
+}
+
+@media (min-width: 75rem) { /* 1200px */
+    .c-btn {
+        font-size: 1.6rem;
+    }
+}
+
+.c-btn:is(:hover,:focus) {
+    background-color: var(--color-hover);
+}
+
+.c-btn.is-loading {
+    background-color: var(--color-secondary);
+}
+
+.c-btn.is-loading::after{
+    content: "";
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    border-radius: 50%;
+    color: transparent;
+    border-top: 4px solid rgb(66,139,202);
+    border-right: 4px solid rgb(66,139,202);
+    border-bottom: 4px solid rgb(66,139,202);
+    border-left: 4px solid rgba(66,139,202,.2);
+    margin-left: -4.5em;
+    
+    animation: loading 800ms linear infinite;
+    z-index: 1;
+ }
+
+.c-btn--p {
+    padding: .7em 3em;
+}
+
+
+
+/* ********************** KEYFRAMES ********************** */
+
+@-webkit-keyframes loading{
+    0%{
+        -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+    }
+    100%{
+        -webkit-transform: rotate(360deg);
+                transform: rotate(360deg);
+    }
+}
+@keyframes loading{
+    0%{
+        -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+    }
+    100%{
+        -webkit-transform: rotate(360deg);
+                transform: rotate(360deg);
+    }
+}

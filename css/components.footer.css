@@ -1,0 +1,99 @@
+/* ******************************************** */
+/** COMPONENT: FOOTER
+/* ******************************************** */
+
+/* FOOTER */
+.c-footer {
+    width: 100%;
+    display: block;
+    background-color: var(--color-primary);
+    color: var(--color-lightest);
+    font-size: 1.4rem;
+}
+
+.c-footer__copy {
+    padding-top: calc(var(--section-y)*0.5);
+    padding-bottom: calc(var(--section-y)*0.5);
+}
+
+.c-copy__flex {
+    text-align: center;
+}
+
+.c-copy__link {
+    font-size: 1em;
+    color: var(--color-lightest);
+    /* border-bottom: 0.1em solid var(--color-lightest); */
+    font-weight: 700;
+    transition: color 200ms ease-in-out, border-bottom 200ms ease-in-out;
+}
+
+.c-copy__dev {
+    color: var(--color-lighter);
+    margin-top: 2rem;
+    font-weight: 600;
+}
+
+.c-copy__bloque {
+    display: inline-block;
+    vertical-align: middle;
+    width: 4rem;
+    margin-left: 0.5rem;
+}
+
+.c-copy__bloque:is(:hover, :focus) {
+    opacity: .6;
+}
+
+/* ********************** SHORT MOBILE ********************** */
+
+@media (max-width: 22.5rem){ /* 360px */
+}
+
+
+
+
+
+/* ********************** TALL MOBILE PORTRAIT ********************** */
+
+@media (max-width: 47.9375rem) and (min-height: 45.625rem){ /* 767px, 730px */
+}
+
+ 
+
+
+
+/* ********************** MOBILE LANDSCAPE ********************** */
+
+@media (orientation: landscape) and (min-width: 31.25rem) and (max-width: 47.9375rem) { /* 500px, 767px */
+}
+
+
+
+
+
+/* ********************** Solo mobile ********************** */
+
+@media (max-width: 47.9375rem) { /* 767px */
+    .c-copy__link {
+        display: inline-block;
+        margin-top: 2rem;
+    }
+}
+
+/* ********************** de Mobile a TABLET ********************** */
+
+@media (min-width: 48rem) { /* 768px */
+    .c-copy__flex {
+        display: flex;
+        justify-content: space-between;
+    }
+}
+
+/* ********************** hover ********************** */
+@media (hover: hover) {
+    .c-copy__link:is(:hover, :focus) {
+        color: var(--color-secondary);
+        /* border-bottom: 0.1em solid var(--color-secondary); */
+    }
+}

@@ -1,0 +1,134 @@
+/* ******************************************** */
+/** COMPONENT: HEADER
+/* ******************************************** */
+
+/* HEADER */
+.c-header {
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--header);
+    z-index: 2;
+}
+
+.c-header__flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.c-header__brand {
+    width: 120px;
+}
+
+.c-brand__link {
+    display: block;
+    width: 100%;
+}
+.c-header.is-fixed .c-brand__link {
+    display: block;
+}
+
+.c-brand__logo {
+    display: block;
+    width: 100%;
+    height: auto;
+    fill: var(--color-lightest);
+    padding-bottom: .1em;
+}
+
+.c-brand__logo.is-active {
+    fill: var(--color-secondary);
+}
+
+.c-brand__logo.is-closing {
+    transition: 1s var(--easeInOutCirc);
+}
+
+/* ********************** SHORT MOBILE ********************** */
+
+@media (max-width: 22.5rem){ /* 360px */
+}
+
+
+
+
+
+/* ********************** TALL MOBILE PORTRAIT ********************** */
+
+@media (max-width: 47.9375rem) and (min-height: 45.625rem){ /* 767px, 730px */
+}
+
+ 
+
+
+
+/* ********************** MOBILE LANDSCAPE ********************** */
+
+@media (orientation: landscape) and (min-width: 31.25rem) and (max-width: 47.9375rem) { /* 500px, 767px */
+}
+
+
+
+
+
+/* ********************** de Mobile a TABLET ********************** */
+
+@media (min-width: 48rem) { /* 768px */
+}
+@media (min-width: 48rem) and (orientation: portrait) {
+}
+
+
+
+
+/* ********************** de Tablet a DESKTOP ********************** */
+
+@media (min-width: 61.25rem) { /* 980px */
+    .c-header__brand {
+        width: 94px;
+    }
+}
+
+
+
+
+/* ********************** de Desktop a DESKTOP 2 ********************** */
+
+@media (min-width: 75rem) { /* 1200px */
+    .c-header__brand {
+        width: 162px;
+    }
+}
+@media (min-width: 75rem) and (min-height: 45rem){
+}
+
+
+
+
+/* ********************** de Desktop 2 a HD ********************** */
+
+@media (min-width: 87.5rem) { /* 1400px */
+}
+@media (min-width: 87.5rem) and (min-height: 49.375rem) { /* 1400px, 790px */
+}
+
+
+
+
+/* ********************** de Hd a FULL HD ********************** */
+
+@media (min-width: 160rem) {
+}
+@media (min-width: 160rem) and (min-height: 49.375rem){ /* 1400px, 790px */
+}
+@media (min-width: 160rem) and (min-height: 56.25rem){ /* 1400px, 900px */
+}
+
+@media (min-width: 112.5rem) { /* 1800px */
+}
+@media (min-width: 112.5rem) and (min-height: 56.25rem) { /* 1800px, 900px */
+}

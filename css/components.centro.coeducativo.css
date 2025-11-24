@@ -1,0 +1,129 @@
+/* ******************************************** */
+/** COMPONENT: CENTRO-COEDUCATIVO
+/* ******************************************** */
+
+/* CENTRO-COEDUCATIVO */
+.c-coeducativo {
+    position: relative;
+    width: 100%;
+    color: var(--color-secondary);
+    position: relative;
+    text-align: center;
+}
+/* Background */
+.c-coeducativo:before {
+    content: "";
+    background-color: var(--color-lighter);
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: -1;
+}
+.c-coeducativo:after {
+    content: "";
+    background: url(../images/textura-grain-transparent.png) repeat center/100px auto;
+    opacity: 0.1;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    position: absolute;
+    z-index: -1;
+}
+.c-coeducativo__wrapper >*:not(:first-child) {
+    margin-top: 2em;
+}
+.c-coeducativo__text {
+    max-width: 36.5em;
+    margin-left: auto;
+    margin-right: auto;
+}
+.c-coeducativo__btn {
+    border-radius: 100vmax;
+    text-transform: initial;
+}
+:root .c-coeducativo__video {
+    display: block;
+    width: 100%;
+    /* height: calc( 100vh - var(--header));
+    object-fit: cover; */
+    height: auto;
+    margin-top: 5em;
+}
+/* DECO */
+.c-coeducativo__pic {
+    display: none;
+}
+/* ********************** SOLO MOBILE ********************** */
+@media (max-width: 47.9375rem){ /* 767px */
+    .c-coeducativo__btn{
+        font-size: 1.5rem;
+    }
+}
+/* ********************** De Mobile a TABLET ********************** */
+@media (min-width: 48rem) { /* 768px */
+    .c-coeducativo__container {
+        position: relative;
+    }
+    /* DECO */
+    .c-coeducativo__pic {
+        display: block;
+        position: absolute;
+        top: 0;
+        left: var(--space-x-n);
+        z-index: 1;
+        margin-top: -8rem;
+        max-width: 23rem;
+        width: 100%;
+        margin-left: -6rem;
+    }
+    .c-pic--right {
+        left: initial;
+        right: 0;
+        margin-top: -4rem;
+    }
+}
+/* ********************** De Tablet a DESKTOP ********************** */
+@media (min-width: 61.25rem) { /* 980px */
+    /* DECO */
+    .c-coeducativo__pic {
+        margin-top: -4.5rem;
+        max-width: 26rem;
+        width: 100%;
+        margin-left: -5rem;
+    }
+    .c-pic--right {
+        margin-top: -6rem;
+    }
+}
+/* ********************** de Desktop a DESKTOP 2 ********************** */
+@media (min-width: 75rem) { /* 1200px */
+    /* DECO */
+    .c-coeducativo__pic {
+        margin-top: -2rem;
+        max-width: 30rem;
+    }
+}
+@media (min-width: 75rem) and (min-height: 45rem){
+    .c-coeducativo__btn{
+        padding-block: 0.75em;
+    }
+
+}
+/* ********************** de Desktop 2 a FULL HD ********************** */
+@media (min-width: 90rem) { /* 1440px */
+    .c-coeducativo__video
+    {
+        max-width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    /* DECO */
+    .c-coeducativo__pic
+    {
+        margin-top: -6rem;
+        max-width: 36rem;
+    }
+}

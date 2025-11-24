@@ -1,0 +1,189 @@
+/* ******************************************** */
+/** COMPONENT: ABOUT US
+/* ******************************************** */
+
+/* ABOUT US */
+.c-about {
+    color: var(--color-lighter);
+    position: relative;
+}
+
+.c-about::before {
+    content: "";
+    background-color: var(--color-secondary);
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: -1;
+}
+
+.c-about::after {
+    content: "";
+    background: url(../images/textura-grain-transparent.png) repeat center/100px auto;
+    opacity: 0.2;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    position: absolute;
+    z-index: -1;
+}
+
+.c-about__text:not(:first-child) {
+    margin-top: 2rem;
+}
+
+
+.c-about__group {
+    position: relative;
+    margin-top: calc( var(--section-y) * 0.5 );
+}
+
+.c-about__pic {
+    display: block;
+    width: calc( 100% - 1.6rem );
+    margin: 0 auto;
+    clip-path: polygon(
+        14% 8%,
+        88% 0%,
+        100% 63%,
+        97% 78%,
+        73% 100%,
+        2% 85%,
+        0% 41%
+    );
+    z-index: 1;
+}
+
+.c-about__deco {
+    width: 3%;
+    position: absolute;
+    top: 10px;
+    left: auto;
+    right: 5%;
+    z-index: 2;
+}
+
+.c-pic__svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+
+/* ! ANIMACIONES */
+
+.c-about__transition{
+    transform: translate3d(0,6rem,0);
+    opacity: 0;
+}
+.is-visible .c-about__transition{
+    transform: translate3d(0,0,0);
+    opacity: 1;
+    transition:
+        opacity 850ms ease-out,
+        transform 1s var(--easeOutCubic);
+}
+
+.is-visible .c-about__text{ transition-delay: 250ms }
+.is-visible .c-about__text + .c-about__text{ transition-delay: 500ms }
+.is-visible .c-about__pic{ transition-delay: 750ms }
+
+
+
+
+
+/* ********************** SHORT MOBILE ********************** */
+
+@media (max-width: 22.5rem){ /* 360px */
+}
+
+
+
+
+
+/* ********************** TALL MOBILE PORTRAIT ********************** */
+
+@media (max-width: 47.9375rem) and (min-height: 45.625rem){ /* 767px, 730px */
+}
+
+ 
+
+
+
+/* ********************** MOBILE LANDSCAPE ********************** */
+
+@media (orientation: landscape) and (min-width: 31.25rem) and (max-width: 47.9375rem) { /* 500px, 767px */
+}
+
+
+
+
+
+/* ********************** de Mobile a TABLET ********************** */
+
+@media (min-width: 48rem) { /* 768px */
+
+    .c-about__pic {
+        width: 90%;
+        max-width: 165.8rem;
+    }
+    
+    .c-about__deco {
+        width: 2%;
+        position: absolute;
+        top: 2.4rem;
+        left: auto;
+        right: 8%;
+    }
+}
+@media (min-width: 48rem) and (orientation: portrait) {
+}
+
+
+
+
+/* ********************** de Tablet a DESKTOP ********************** */
+
+@media (min-width: 61.25rem) { /* 980px */
+
+    .c-about__pic {
+        width: 70%;
+    }
+    .c-about__deco{
+        right: 14%;
+    }
+
+}
+
+
+
+
+/* ********************** de Desktop a DESKTOP 2 ********************** */
+
+@media (min-width: 75rem) { /* 1200px */
+}
+@media (min-width: 75rem) and (min-height: 45rem){
+}
+
+
+
+
+/* ********************** de Desktop 2 a HD ********************** */
+
+@media (min-width: 87.5rem) { /* 1400px */
+}
+
+
+
+/* ********************** de Hd a FULL HD ********************** */
+
+@media (min-width: 90rem) { /* 1600 */
+}
+
+
+@media (min-width: 120rem) { /* 1920px */
+}

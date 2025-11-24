@@ -1,0 +1,167 @@
+/* ******************************************** */
+/** COMPONENT: CITA
+/* ******************************************** */
+
+/* CITA */
+.c-cita {
+    font-size: 1.7rem;
+    text-align: center;
+    color: var(--color-primary);
+    position: relative;
+}
+
+.c-cita::before {
+    content: "";
+    background-color: var(--color-secondary);
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: -1;
+}
+
+.c-cita::after {
+    content: "";
+    background: url(../images/textura-grain-transparent.png) repeat center/100px auto;
+    opacity: 0.2;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    position: absolute;
+    z-index: -1;
+}
+
+/* .c-cita__section {
+    padding-top: calc(var(--space-y)*1.5);
+    padding-bottom: calc(var(--space-y)*1.5);
+} */
+
+.c-cita__deco {
+    --width: 10rem;
+
+    display: block;
+    width: var(--width);
+    margin: 0 auto;
+}
+
+.c-deco__img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.c-cita__frase {
+    font-weight: 600;
+    font-size: clamp(2rem, 3.20vw, 3.8rem);
+    max-width: 21em;
+    
+    margin: 2rem auto auto;
+    color: var(--color-lighter);
+}
+
+.c-cita__autor {
+    display: block;
+    margin-top: 2rem;
+    text-transform: uppercase;
+}
+
+
+
+/* ! ANIMATION */
+
+.c-cita__transition{
+    transform: translate3d(0,6rem,0);
+    opacity: 0;
+}
+.is-visible .c-cita__transition{
+    transform: translate3d(0,0,0);
+    opacity: 1;
+    transition:
+        opacity 850ms ease-out,
+        transform 1s var(--easeOutCubic);
+}
+
+.is-visible .c-cita__frase{ transition-delay: 250ms }
+.is-visible .c-cita__autor{ transition-delay: 600ms }
+
+
+
+
+
+/* ********************** SHORT MOBILE ********************** */
+
+@media (max-width: 374px) {
+    .c-cita__frase {
+        width: 85%;
+    }
+}
+
+
+/* ********************** de Mobile a TABLET ********************** */
+
+@media (min-width: 48rem) { /* 768px */
+
+
+    .c-cita__frase {
+        padding-inline: 0;
+    }
+
+
+}
+@media (min-width: 48rem) and (orientation: portrait) {
+}
+
+
+
+
+/* ********************** de Tablet a DESKTOP ********************** */
+
+@media (min-width: 61.25rem) { /* 980px */
+
+    .c-cita__deco {
+        --width: clamp(12rem, 11vw, 17.5rem);
+    }
+
+    .c-cita__frase {
+        width: 100%;
+        padding-inline: 0;
+        font-size: clamp(3rem, 2.4vw, 3.8rem);
+    }
+
+}
+
+
+
+
+/* ********************** de Desktop a DESKTOP 2 ********************** */
+
+@media (min-width: 75rem) { /* 1200px */
+    
+
+}
+@media (min-width: 75rem) and (min-height: 45rem){
+}
+
+
+
+
+/* ********************** de Desktop 2 a HD ********************** */
+
+@media (min-width: 87.5rem) { /* 1400px */
+}
+@media (min-width: 87.5rem) and (min-height: 49.375rem) { /* 1400px, 790px */
+    /* .c-cita__section {
+        padding-top: calc(var(--space-y)*0.5);
+        padding-bottom: calc(var(--space-y)*0.5);
+    } */
+}
+
+
+
+
+/* ********************** de Hd a FULL HD ********************** */
+
+@media (min-width: 90rem) {
+}

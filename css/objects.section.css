@@ -1,0 +1,119 @@
+/* ******************************************** */
+/** OBJECTS: SECTION
+/* ******************************************** */
+
+/* SECTION */
+
+:root{
+    --section-y: var(--space-y);
+}
+
+.o-section {
+    /* padding-top: calc(var(--section-y)*1.7);
+    padding-bottom: calc(var(--section-y)*1.7); */
+    padding-top: var(--section-y);
+    padding-bottom: var(--section-y);
+}
+
+.o-section--carousel{
+    padding-top: var(--section-y);
+    padding-bottom: var(--section-y);
+}
+
+.o-section--t{
+    padding-top: var(--section-y);
+}
+.o-section--b{
+    padding-bottom: var(--section-y);
+}
+
+
+
+
+
+/* ********************** SHORT MOBILE ********************** */
+
+@media (max-width: 22.5rem){ /* 360px */
+}
+
+
+
+
+
+/* ********************** TALL MOBILE PORTRAIT ********************** */
+
+@media (max-width: 47.9375rem) and (min-height: 45.625rem){ /* 767px, 730px */
+}
+
+ 
+
+
+
+/* ********************** MOBILE LANDSCAPE ********************** */
+
+@media (orientation: landscape) and (min-width: 31.25rem) and (max-width: 47.9375rem) { /* 500px, 767px */
+}
+
+
+
+
+
+/* ********************** de Mobile a TABLET ********************** */
+
+@media (min-width: 48rem) { /* 768px */
+
+    :root{
+        --section-y: calc(var(--space-y) * 1.5);
+    }
+
+    .o-section--xs {
+        --section-y: var(--space-y);
+    }
+}
+@media (min-width: 48rem) and (orientation: portrait) {
+}
+
+
+
+
+/* ********************** de Tablet a DESKTOP ********************** */
+
+@media (min-width: 61.25rem) { /* 980px */
+}
+
+
+
+
+/* ********************** de Desktop a DESKTOP 2 ********************** */
+
+@media (min-width: 75rem) { /* 1200px */
+}
+@media (min-width: 75rem) and (min-height: 45rem){
+}
+
+
+
+
+/* ********************** de Desktop 2 a HD ********************** */
+
+@media (min-width: 87.5rem) { /* 1400px */
+}
+@media (min-width: 87.5rem) and (min-height: 49.375rem) { /* 1400px, 790px */
+}
+
+
+
+
+/* ********************** de Hd a FULL HD ********************** */
+
+@media (min-width: 160rem) {
+}
+@media (min-width: 160rem) and (min-height: 49.375rem){ /* 1400px, 790px */
+}
+@media (min-width: 160rem) and (min-height: 56.25rem){ /* 1400px, 900px */
+}
+
+@media (min-width: 112.5rem) { /* 1800px */
+}
+@media (min-width: 112.5rem) and (min-height: 56.25rem) { /* 1800px, 900px */
+}

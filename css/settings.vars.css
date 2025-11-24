@@ -1,0 +1,206 @@
+/* ******************************************** */
+/** SETTINGS: VARIABLES
+/* ******************************************** */
+
+:root{
+    --font: 'Poppins', sans-serif;
+
+    /* Colors */
+
+    --color-primary: #5E9873;
+    --color-primary-rgb: 94 152 115;
+    --color-primary-hsl: 223 100% 50%;
+
+    --color-secondary: #3B463E;
+    --color-secondary-rgb: 59 70 62;
+    --color-secondary-hsl: 136 9% 25%;
+
+    --color-hover: var(--color-secondary);
+    --color-hover-hsl: var(--color-secondary-hsl);
+    --color-success: #41C044;
+    --color-error: #ff1f1f;
+
+
+    --color-orange: #B24623;
+    --color-lighter: #DFDBD5;
+    --color-lighter-rgb: 223 219 213;
+    --color-lightest: #FFFFFF;
+    --color-darkest-rgb: 0 0 0;
+
+    /* --color-success: #5dfd2c; */
+    --color-error: #f94646;
+    
+    /* Sizes */
+    --space-x: 2.4rem;
+    --space-x-n: -2.4rem;
+    --space-y: 5.6rem;
+    --space-x-content: 8rem;
+
+    --wrapper: 1440px;
+    --header: 60px;
+    --tap-size: 48px;
+
+    /* Transitions */
+    --easeOutCubic: cubic-bezier(0.22, 0.61, 0.36, 1);
+    --easeInOutCirc: cubic-bezier(0.785, 0.135, 0.150, 0.860);
+}
+
+
+
+
+
+/* ********************** SHORT MOBILE ********************** */
+
+@media (max-width: 22.5rem){ /* 360px */
+
+    :root{
+        --space-x: 1.6rem;
+        --space-y: 2.4rem;
+    }
+
+}
+
+
+
+
+
+/* ********************** TALL MOBILE PORTRAIT ********************** */
+
+@media (max-width: 47.9375rem) and (min-height: 45.625rem){ /* 767px, 730px */
+
+    /* :root{
+        --header: 80px;
+    } */
+
+}
+
+ 
+
+
+
+/* ********************** MOBILE LANDSCAPE ********************** */
+
+@media (orientation: landscape) and (min-width: 31.25rem) and (max-width: 47.9375rem) { /* 500px, 767px */
+
+    /* :root{
+        --space-y: 2.4rem;
+        --header: 60px;
+    } */
+
+}
+
+
+
+
+
+/* ********************** de Mobile a TABLET ********************** */
+
+@media (min-width: 48rem) { /* 768px */
+    
+    :root{
+        --space-x: 3.2rem;
+        --space-x-n: -3.2rem;
+    }
+
+}
+@media (min-width: 48rem) and (orientation: portrait) {
+    
+    :root{
+        --header: 80px;
+        --space-y: 6rem;
+    }
+
+}
+
+
+
+
+/* ********************** de Tablet a DESKTOP ********************** */
+
+@media (min-width: 61.25rem) { /* 980px */
+
+    :root{
+        --header: 90px;
+        --space-y: 6rem;
+    }
+
+}
+
+
+
+
+/* ********************** de Desktop a DESKTOP 2 ********************** */
+
+@media (min-width: 75rem) { /* 1200px */
+
+    :root{
+        --space-x: 4.4rem;
+    }
+
+}
+@media (min-width: 75rem) and (min-height: 45rem){ /* 1200, 720 */
+
+    :root{
+        --header: 70px;
+        --space-y: 8rem;
+    }
+
+}
+
+
+
+
+/* ********************** de Desktop 2 a HD ********************** */
+
+@media (min-width: 87.5rem) { /* 1400px */
+    
+    :root{
+        --space-x: 3.6rem;
+        --space-x-n: -3.6rem;
+    }
+
+}
+@media (min-width: 87.5rem) and (min-height: 49.375rem) { /* 1400px, 790px */
+    
+    /* :root{
+        --space-y: 18rem;
+    } */
+
+}
+
+
+
+
+/* ********************** de Hd a FULL HD ********************** */
+
+@media (min-width: 160rem) {
+}
+@media (min-width: 160rem) and (min-height: 49.375rem){ /* 1400px, 790px */
+
+    /* :root{
+        --header: 160px;
+    } */
+
+}
+@media (min-width: 160rem) and (min-height: 56.25rem){ /* 1400px, 900px */
+    
+    /* :root{
+        --space-y: 7.2rem;
+    } */
+
+}
+@media (min-width: 112.5rem) { /* 1800px *./
+    
+    /* :root{
+        --space-x: 6rem;
+        --space-x-n: -6rem;
+    } */
+
+}
+@media (min-width: 112.5rem) and (min-height: 56.25rem) { /* 1800px, 900px */
+    
+    /* :root{
+        --header-xs: 100px;
+    } */
+
+}

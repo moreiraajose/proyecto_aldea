@@ -1,0 +1,174 @@
+/* ******************************************** */
+/** COMPONENT: FORM
+/* ******************************************** */
+
+/* FORM */
+.c-form {
+    display: block;
+    margin-top: 3em;
+    margin-bottom: 2em;
+}
+
+.c-form__title {
+    display: block;
+    font-size: 1.8rem;
+    color: var(--color-lighter);
+    font-weight: 600;
+    padding-left: 1em;
+    margin-top: 1em;
+}
+
+.c-form__input {
+    width: 100%;
+    border: 1px solid var(--color-lightest);
+    border-radius: 2.5rem;
+    padding: 1.5rem;
+    font-size: 1.3rem;
+    color: var(--color-lightest);
+    margin-top: 1rem;
+}
+
+.c-form__input::-webkit-input-placeholder {
+    color: var(--color-lightest);
+}
+
+.c-form__input::-moz-placeholder {
+    color: var(--color-lightest);
+}
+
+.c-form__input::placeholder {
+    color: var(--color-lightest);
+}
+
+.c-form__input:focus {
+    background-color: var(--color-lightest);
+    border: 1px solid var(--color-primary);
+    color: var(--color-dark);
+    transition: 200ms var(--easeInOutCirc);
+}
+
+.c-form__input--error {
+    display: block;
+    font-size: 1.4em;
+    margin-top: 1rem;
+    color: var(--color-error);
+    padding-left: 1.6rem;
+}
+
+.c-form__btn {
+    display: block;
+    border-radius: 25px;
+    margin-top: 2rem;
+    font-size: 1.6rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.c-form__message-content {
+    display: none;
+}
+
+.c-form__message-content.is-showing {
+    display: block;
+}
+
+.c-form__message-content.is-error {
+    color: var(--color-error);
+}
+
+.c-form__message-content.is-success {
+    color: var(--color-success);
+}
+
+.c-message__title {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: 600;
+    padding-left: 1em;
+    margin-top: 1em;
+    text-align: center;
+}
+
+/* ********************** SHORT MOBILE ********************** */
+
+@media (max-width: 22.5rem){ /* 360px */
+}
+
+
+
+
+
+/* ********************** TALL MOBILE PORTRAIT ********************** */
+
+@media (max-width: 47.9375rem) and (min-height: 45.625rem){ /* 767px, 730px */
+}
+
+ 
+
+
+
+/* ********************** MOBILE LANDSCAPE ********************** */
+
+@media (orientation: landscape) and (min-width: 31.25rem) and (max-width: 47.9375rem) { /* 500px, 767px */
+}
+
+
+
+
+
+/* ********************** de Mobile a TABLET ********************** */
+
+@media (min-width: 48rem) { /* 768px */
+    .c-form__input {
+        font-size: 1.6rem;
+    }
+    
+}
+@media (min-width: 48rem) and (orientation: portrait) {
+}
+
+
+
+
+/* ********************** de Tablet a DESKTOP ********************** */
+
+@media (min-width: 61.25rem) { /* 980px */
+
+}
+
+
+
+
+/* ********************** de Desktop a DESKTOP 2 ********************** */
+
+@media (min-width: 75rem) { /* 1200px */
+}
+@media (min-width: 75rem) and (min-height: 45rem){
+}
+
+
+
+
+/* ********************** de Desktop 2 a HD ********************** */
+
+@media (min-width: 87.5rem) { /* 1400px */
+}
+@media (min-width: 87.5rem) and (min-height: 49.375rem) { /* 1400px, 790px */
+}
+
+
+
+
+/* ********************** de Hd a FULL HD ********************** */
+
+@media (min-width: 160rem) {
+}
+@media (min-width: 160rem) and (min-height: 49.375rem){ /* 1400px, 790px */
+}
+@media (min-width: 160rem) and (min-height: 56.25rem){ /* 1400px, 900px */
+}
+
+@media (min-width: 112.5rem) { /* 1800px */
+}
+@media (min-width: 112.5rem) and (min-height: 56.25rem) { /* 1800px, 900px */
+}

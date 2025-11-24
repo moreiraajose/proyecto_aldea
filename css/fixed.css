@@ -1,0 +1,38 @@
+/* ******************************************** */
+/** FIXED
+/* ******************************************** */
+
+/* Settings */
+
+/* Generic */
+@import url(generic.screen.css);
+
+/* Objects */
+
+/* Components */
+@import url(components.header.css);
+@import url(components.nav.css);
+@import url(components.hero.css);
+@import url(components.btn.css);
+@import url(components.cita.css);
+@import url(components.location.video.css);
+@import url(components.text-trail.css);
+@import url(components.vivirenaldea.css);
+@import url(components.slider.css);
+@import url(components.casas.css);
+@import url(components.centro.coeducativo.css);
+@import url(components.naturaleza.css);
+@import url(components.about.css);
+@import url(component.espacios.css);
+@import url(component.location.css);
+@import url(components.socios.css);
+@import url(components.contact.css);
+@import url(components.form.css);
+@import url(components.footer.css);
+
+/* Utilities */
+@import url(utilities.general.css);
+
+/* Carousel */
+@import url(tiny-slider.css);
+@import url(tiny-slider-custom.css);

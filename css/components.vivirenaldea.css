@@ -1,0 +1,237 @@
+/* ******* TINY SLIDER ******* */
+
+
+/* VIVIR EN ALDEA */
+.c-aldea {
+    color: var(--color-secondary);
+    position: relative;
+}
+
+.c-aldea::before {
+    content: "";
+    background-color: var(--color-lighter);
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: -1;
+}
+
+.c-aldea::after {
+    content: "";
+    background: url(../images/textura-grain-transparent.png) repeat center/100px auto;
+    opacity: 0.1;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    position: absolute;
+    z-index: -1;
+}
+
+.c-aldea__list {
+    display: flex;
+    height: 100%;
+}
+
+.c-aldea__item {
+    position: relative;
+}
+
+.c-aldea__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 auto;
+    height: 100%;
+}
+
+.c-aldea__content--p {
+    padding-left: 1rem;
+}
+
+.c-aldea__pic {
+    display: none;
+    /* position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    clip-path: polygon(0% 0%, 100% 0%, 84% 100%, 4% 74%);
+    width: 100%;
+    height: 8%; */
+}
+
+.c-aldea__pic--rigth {
+    top: auto;
+    bottom: 0;
+    height: 6%;
+    clip-path: polygon(0% 100%, 7% 43%, 25% 0%, 74% 19%, 100% 100%);
+}
+
+.c-aldea__text {
+    margin-top: 2rem;
+}
+
+.c-aldea__btn {
+    border-radius: 2.5rem;
+    margin: 0 auto;
+    margin-top: 1.5em;
+}
+
+.c-aldea__img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 2rem;
+}
+
+
+
+/* ! ANIMACIONES */
+
+.c-aldea__transition{
+    transform: translate3d(0,6rem,0);
+    opacity: 0;
+}
+.is-visible .c-aldea__transition{
+    transform: translate3d(0,0,0);
+    opacity: 1;
+    transition:
+        opacity 850ms ease-out,
+        transform 1s var(--easeOutCubic);
+}
+
+.is-visible .c-aldea__text{ transition-delay: 250ms }
+.is-visible .c-aldea__btn{ transition-delay: 600ms }
+
+
+
+/* ********************** de Short-Mobile a MOBILE ********************** */
+@media (min-width: 23.4rem) {/* 375px */
+    .c-aldea__pic--rigth {
+        top: auto;
+        bottom: 0;
+        height: 10%;
+        clip-path: polygon(0% 100%, 7% 43%, 25% 0%, 74% 19%, 100% 100%);
+    }
+}
+
+/* ********************** de Mobile a TABLET ********************** */
+
+@media (min-width: 768px) {
+
+
+    .c-aldea {
+        --padding-top: calc(var(--section-y) * 2);
+        --padding-bottom: calc(var(--section-y) * 2);
+    }
+    .c-aldea__content {
+        padding-block: var(--padding-top) var(--padding-bottom)
+    }
+    .c-aldea__img {
+        padding: 0 7rem;
+    }
+    
+    .c-aldea__pic {
+        display: block;
+        position: absolute;
+        top: 10px;
+        left: 0;
+        bottom: 10px;
+        z-index: -1;
+        clip-path: polygon(0% 0%, 72% 1%, 100% 84%, 0% 100%);
+        width: 8%;
+        height: 95%;
+    }
+
+    .c-aldea__pic--rigth {
+        left: auto;
+        right: 0;
+        top: 0;
+        /* clip-path: polygon(60% 1%,85% 18%,82% 80%,53% 100%,25% 100%,10% 87%,28% 33%); */
+        clip-path: polygon(100% 0%,100% 100%,32% 99%,0% 89%,6% 46%);
+        width: 17%;
+    }
+
+    .c-aldea__pic--left {
+        position: absolute;
+        top: 0;
+        left: 0;
+        bottom: 10px;
+        z-index: -1;
+        clip-path: polygon(0% 0%, 100% 11%, 90% 72%, 0% 100%);
+        width: 15%;
+    }
+
+    .c-aldea__btn {
+        margin-top: 2.5em;
+    }
+
+
+    /* Trail */
+    
+    .c-aldea__trail {
+        --left: 10%;
+        --top: 20%;
+        --rotate: -4deg;
+    
+        position: absolute;
+        left: var(--left);
+        top: var(--top);
+    }
+    .c-aldea__trail .c-text-trail__cut--1 {
+        --rotate: -25deg;
+        --offset-x: 0.3em;
+        --offset-y: 0em;
+    }
+    .c-aldea__trail .c-text-trail__cut--2 {
+        --rotate: 41deg;
+        --offset-x: -2.5%;
+        --offset-y: 5%;
+    }
+    .c-aldea__trail .c-text-trail__cut--3 {
+        --rotate: -15deg;
+        --offset-x: .15em;
+        --offset-y: 0.05em;
+    }
+    
+}
+
+
+
+@media (min-width: 61.25rem) { /* 980px */
+
+    /* Trail */
+
+    .c-aldea__trail {
+        /* --left: 15%; */
+        /* --top: 30%; */
+        --left: 10%;
+        --top: 25%;
+        --rotate: -6deg;
+    }
+    .c-aldea__trail .c-text-trail__cut--1 {
+        --rotate: -35deg;
+    }
+
+}
+
+
+
+@media (min-width: 87.5rem) { /* 1400px */
+
+    .c-aldea__trail {
+        --left: 8%;
+        --top: 30%;
+    }
+
+}
+
+@media (min-width: 87.5rem) { /* 1600px */
+
+    .c-aldea__trail {
+        --left: 10%;
+    }
+
+}

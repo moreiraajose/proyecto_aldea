@@ -1,0 +1,70 @@
+/* ******************************************** */
+/** OBJECTS: STRUCTURE
+/* ******************************************** */
+
+/* STRUCTURE */
+
+.o-wrapper{
+    width: 100%;
+    max-width: var(--wrapper);
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: var(--space-x);
+    padding-right: var(--space-x);
+}
+
+.o-wrapper-content {
+    width: 77%;
+    margin: 0 auto;
+}
+
+@media (min-width: 48rem) {
+    .o-wrapper-content {
+        width: 85%;
+        padding-left: var(--space-x-content);
+        padding-right: var(--space-x-content);
+    }
+}
+
+@media (min-width: 980px){
+    .o-wrapper{
+        --vw: 6vw;
+
+        width: calc(100% - var(--vw) );
+    }
+    
+    /* .o-wrapper-content {
+        width: 65%;
+        padding-left: var(--space-x-content);
+        padding-right: var(--space-x-content);
+    } */
+    .o-wrapper-content {
+        width: 54%;
+        max-width: 82rem;
+        padding-inline: 0;
+    }
+
+}
+
+/* ********************** de Desktop a DESKTOP 2 ********************** */
+
+@media (min-width: 75rem) { /* 1200px */
+}
+@media (min-width: 75rem) and (min-height: 45rem){
+}
+
+@media (min-width: 87.5rem) { /* 1400px */
+
+    .o-wrapper-content {
+        width: 42%;
+    }
+
+}
+
+@media (min-width: 100rem){
+
+    .o-wrapper{
+        --vw: 12vw;
+    }
+
+}

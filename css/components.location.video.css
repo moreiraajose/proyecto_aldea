@@ -1,0 +1,33 @@
+/* ******************************************** */
+/** COMPONENT: LOCATION VIDEO
+/* ******************************************** */
+
+/* LOCATION VIDEO */
+.c-location-video {
+    position: relative;
+    width: 100%;
+    height: calc(100vh - var(--header));
+}
+
+.c-location-video__video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.c-location-video__video-video {
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+}
+
+@media (orientation: portrait){
+
+    .c-location-video__video-video {
+        object-position: 85% 50%;
+    }
+
+}

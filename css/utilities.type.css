@@ -1,0 +1,53 @@
+/* ******************************************** */
+/** UTILITIES: TYPE
+/* ******************************************** */
+
+/* TEXT */
+
+.u-text{
+    /* font-size: clamp(1.6rem, 4.26vw, 1.8rem); */
+    font-size: 1.4rem;
+    line-height: 1.7;
+    color: var(--color-darker);
+}
+
+.u-text a {
+    font-size: 1em;
+}
+
+@media (min-width: 48rem) { /* 768px */
+    /* .u-text{
+        font-size: 1.5rem;
+    } */
+}
+
+@media (min-width: 75rem) { /* 1200px */
+    .u-text{
+        font-size: 1.6rem;
+    }
+}
+@media (min-width: 112.5rem) { /* 1800px */
+    .u-text{
+        font-size: 1.7rem;
+    }
+}
+
+
+
+/* HEADING */
+
+.u-heading{
+    /* font-size: clamp(3.4rem, 3.20vw, 4.8rem); */
+    font-size: 3.4rem;
+    font-weight: 600;
+}
+@media (min-width: 48rem) { /* 768px */
+    .u-heading{
+        font-size: 4rem;
+    }
+}
+@media (min-width: 61.25rem) { /* 980px */
+    .u-heading{
+        font-size: clamp(4.8rem, 3vw, 7rem);
+    }
+}

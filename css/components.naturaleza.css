@@ -1,0 +1,350 @@
+/* ******************************************** */
+/** COMPONENT: NATURALEZA
+/* ******************************************** */
+
+/* NATURALEZA */
+
+.c-naturaleza {
+    display: block;
+    position: relative;
+}
+
+.c-naturaleza__bg{
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+.c-naturaleza__wrapper{
+    min-height: calc(100vh - var(--header));
+    display: grid;
+    place-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.c-naturaleza__content {
+    padding-block: calc( var(--section-y) * 1.15) var(--section-y);
+    color: var(--color-secondary);
+    position: relative;
+    padding-inline: var(--space-x);
+    clip-path: polygon(
+        0% calc( var(--section-y) * 0.5),
+        33% 0%,
+        100% calc( var(--section-y) * 0.75),
+        100% calc( 100% - 2.6rem),
+        75% calc( 100% - 0.8rem),
+        15% 100%,
+        0% calc( 100% - 3.8rem)
+    );
+}
+@media (max-width: 61.1875rem ){ /* 979px */
+
+    .c-naturaleza__content {
+        width: 100%;
+    }
+
+
+}
+
+.c-naturaleza__content::before,
+.c-naturaleza__content::after {
+    content: "";
+    background-color: var(--color-lighter);
+    opacity: 0.95;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: -1;
+}
+.c-naturaleza__content::after {
+    background: url(../images/textura-grain-transparent.png) repeat center/100px auto;
+    opacity: 0.1;
+}
+
+
+/* .c-naturaleza__title {
+    line-height: 0.8;
+} */
+
+.c-naturaleza__text {
+    margin-top: 2rem;
+}
+
+.c-naturaleza__list {
+    --cols: 2;
+
+    margin-top: 3rem;
+    display: grid;
+    grid-template-columns: repeat(var(--cols), 1fr);
+    font-size: 1.4rem;
+    gap: 2em;
+    column-gap: 0.5em;
+}
+.c-naturaleza__item {
+    font-weight: 700;
+    text-align: center;
+}
+.c-naturaleza__icon {
+    display: block;
+    width: 50%;
+    max-width: 9.8rem;
+    height: auto;
+    margin-inline: auto;
+    margin-bottom: 0.5em;
+}
+
+
+
+/* ! ANIMACIONES */
+
+.c-naturaleza__transition{
+    transform: translate3d(0,6rem,0);
+    opacity: 0;
+}
+.is-visible .c-naturaleza__transition{
+    transform: translate3d(0,0,0);
+    opacity: 1;
+    transition:
+        opacity 850ms ease-out,
+        transform 1s var(--easeOutCubic);
+}
+
+.is-visible .c-naturaleza__text{ transition-delay: 250ms }
+.is-visible .c-naturaleza__list{ transition-delay: 500ms }
+
+
+
+
+/* ********************** SHORT MOBILE ********************** */
+
+@media (max-width: 25.9rem){ /* 360px */
+}
+
+/* ********************** MOBILE LANDSCAPE ********************** */
+
+@media (orientation: landscape) and (min-width: 31.25rem) and (max-width: 47.9375rem) { /* 500px, 767px */
+
+    .c-naturaleza__list {
+        --cols: 3;
+    }
+
+}
+
+
+
+@media (max-width: 47.95rem) and (min-width: 25.9rem) {
+}
+
+/* ********************** de Mobile a TABLET ********************** */
+
+@media (min-width: 48rem) { /* 768px */
+
+    .c-naturaleza__content {
+        /* max-width: 120rem; */
+        /* margin-inline: auto; */
+        /* padding-block: calc( var(--section-y) * 1.15) var(--section-y); */
+        padding-top: calc( var(--section-y) * 0.9);
+        padding-bottom: calc( var(--section-y) * 0.65);
+        padding-left: calc( var(--space-x) * 3);
+        padding-right: calc( var(--space-x) * 2);
+        clip-path: polygon(
+            0% calc( var(--section-y) * 0.5),
+            25% 0%,
+            100% calc( var(--section-y) * 0.6),
+
+            94% calc( 100% - var(--section-y) * 0.75),
+            78% calc( 100% - var(--section-y) * 0.15),
+            7% 100%
+        );
+    }
+
+    .c-naturaleza__list {
+        --cols: 4;
+
+        padding-right: calc( var(--space-x) * 1);
+        row-gap: 1em;
+    }
+    .c-naturaleza__item:nth-child(5) {
+        grid-column: 2;
+    }
+
+}
+@media (min-width: 48rem) and (orientation: portrait) {
+}
+@media (min-width: 48rem) and (max-width: 61.25rem) { /* 768px, 979px */
+}
+
+
+
+
+/* ********************** de Tablet a DESKTOP ********************** */
+
+@media (min-width: 61.25rem) { /* 980px */
+
+    .c-naturaleza__content {
+        --padding-left: calc( var(--space-x) * 3);
+        --padding-right: calc( var(--space-x) * 2);
+        --padding-x: calc( var(--padding-left) + var(--padding-right) );
+
+        width: calc( 54% + var(--padding-x) );
+        max-width: calc( 82rem + var(--padding-x) );
+
+        padding-top: calc( var(--section-y) * 1.5);
+        padding-bottom: calc( var(--section-y) * 0.75);
+        padding-left: var(--padding-left);
+        padding-right: var(--padding-right);
+
+        clip-path: polygon(
+            0% calc( var(--section-y) * 1.25),
+            20% 0%,
+            100% calc( var(--section-y) * 0.75),
+
+            94% calc( 100% - var(--section-y) * 1.5),
+            82% calc( 100% - var(--section-y) * 0.15),
+            7% 100%
+        );
+    }
+
+}
+
+
+
+
+/* ********************** de Desktop a DESKTOP 2 ********************** */
+
+@media (min-width: 75rem) { /* 1200px */
+
+    .c-naturaleza{
+        padding-block: 0;
+    }
+    .c-naturaleza__wrapper{
+        padding-block: 6rem;
+    }
+
+    .c-naturaleza__list {
+        margin-top: 4rem;
+    }
+    .c-naturaleza__icon {
+        width: 55%;
+        margin-bottom: 0.8em;
+    }
+
+}
+@media (min-width: 75rem) and (min-height: 45rem){
+
+    .c-naturaleza__content {
+        /* --padding-right: calc( var(--space-x) * 3); */
+
+        padding-top: calc( var(--section-y) * 1.1);
+        padding-bottom: calc( var(--section-y) * 0.8);
+
+        clip-path: polygon(
+            0% calc( var(--section-y) * 0.8),
+            20% 0%,
+            100% calc( var(--section-y) * 0.75),
+
+            94% calc( 100% - var(--section-y) * 1.5),
+            82% calc( 100% - var(--section-y) * 0.15),
+            7% 100%
+        );
+    }
+
+}
+
+
+
+
+/* ********************** de Desktop 2 a HD ********************** */
+
+@media (min-width: 87.5rem) { /* 1400px */
+
+    .c-naturaleza__content {
+        --padding-left: calc( var(--space-x) * 5);
+        --padding-right: calc( var(--space-x) * 4);
+
+        padding-bottom: calc( var(--section-y) * 0.85);
+
+        clip-path: polygon(
+            0% calc( var(--section-y) * 1.25),
+            20% 0%,
+            100% calc( var(--section-y) * 0.75),
+
+            96% calc( 100% - var(--section-y) * 1.25),
+            82% calc( 100% - var(--section-y) * 0.15),
+            7% 100%
+        );
+    }
+    
+    .c-naturaleza__list {
+        --cols: 6;
+
+        margin-inline: -10% -13%;
+        gap: 0em;
+    }
+    .c-naturaleza__item:nth-child(5) {
+        grid-column: auto;
+    }
+
+}
+@media (min-width: 87.5rem) and (min-height: 45rem){ /* 1400px, 720px */
+
+    .c-naturaleza__content {
+        /* padding-top: calc( var(--section-y) * 0.75);
+        padding-bottom: calc( var(--section-y) * 0.6); */
+
+        clip-path: polygon(
+            0% calc( var(--section-y) * 0.5),
+            20% 0%,
+            100% calc( var(--section-y) * 0.55),
+
+            95% calc( 100% - var(--section-y) * 0.65),
+            82% calc( 100% - var(--section-y) * 0.15),
+            5% 100%
+        );
+    }
+
+}
+
+
+
+
+/* ********************** de Hd a FULL HD ********************** */
+
+@media (min-width: 100rem) {
+    
+    .c-naturaleza__content {     
+        --padding-left: calc( var(--space-x) * 6);
+        --padding-right: calc( var(--space-x) * 5.5);
+
+        width: calc( 54% + var(--padding-x) );
+        max-width: calc( 82rem + var(--padding-x) / 2 );
+    }
+
+    .c-naturaleza__title {
+        font-size: clamp(4.8rem, 3vw, 5.5rem);
+    }
+    .c-naturaleza__list {
+        font-size: 1.5rem;
+    }
+    :root .c-naturaleza__text {
+        font-size: 1.6rem;
+    }
+    .c-naturaleza__icon{
+        width: 60%;
+    }
+
+}
+@media (min-width: 160rem) and (min-height: 49.375rem){ /* 1400px, 790px */
+}
+@media (min-width: 160rem) and (min-height: 56.25rem){ /* 1400px, 900px */
+}
+
+@media (min-width: 112.5rem) { /* 1800px */
+}
+@media (min-width: 112.5rem) and (min-height: 56.25rem) { /* 1800px, 900px */
+}
